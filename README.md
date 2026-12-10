@@ -1,4 +1,8 @@
-# Tutor Skills
+# Repair a divisibility proof
+
+[Try four symbolic proof cases with residue, finite-difference and counterexample certificates.](PROOF-REPAIR.md)
+
+## Original Tutor Skills collection
 
 Six agent skills for learning with an AI tutor: general study, mathematics, research, programming, AI engineering, and INDENGPT for stricter independent practice.
 

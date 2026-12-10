@@ -1,0 +1,6 @@
+[
+  {"kind":"attempt","method":"residues","values":[0,1]},
+  {"kind":"hint"},
+  {"kind":"attempt","method":"differences","values":[0,0,2]},
+  {"kind":"solution"}
+]
