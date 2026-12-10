@@ -4,6 +4,10 @@ Six agent skills for learning with an AI tutor: general study, mathematics, rese
 
 The tutors help you understand a topic, attempt the work, and repair the part that went wrong. They also answer direct questions directly. If you ask for an explanation or a complete solution, they provide it, while keeping that help separate from evidence of what you can do independently.
 
+## What feedback actually looked like
+
+In [archived case math-02](docs/results/2026-10-20.json), the fictional learner asked whether x² = 4 implies x = 2. The tutor gave x = −2 as a counterexample and stopped there, as requested. Run `python scripts/replay_case.py math-02` for the actual request, reply and review criterion. This is evidence that one response met a narrow instruction. The learner did not submit a fresh proof afterward, so this record does **not** show independent mastery. The original run did not record the exact model.
+
 ## Choose a skill
 
 | Skill | Use it for | Try asking |
