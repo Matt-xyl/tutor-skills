@@ -5,10 +5,10 @@ from math import comb
 from pathlib import Path
 
 CASES={
-    "consecutive":{"a":[0,-1,1],"m":2,"claim":"For every integer n, 2 divides n²−n."},
-    "cubic":{"a":[0,-1,0,1],"m":3,"claim":"For every integer n, 3 divides n³−n."},
-    "strengthen":{"a":[0,-1,1],"m":4,"claim":"For every integer n, 4 divides n²−n."},
-    "square-plus-one":{"a":[1,0,1],"m":3,"claim":"For every integer n, 3 divides n²+1."},
+    "consecutive":{"a":[0,-1,1],"m":2,"claim":"For every integer n, 2 divides n^2 - n."},
+    "cubic":{"a":[0,-1,0,1],"m":3,"claim":"For every integer n, 3 divides n^3 - n."},
+    "strengthen":{"a":[0,-1,1],"m":4,"claim":"For every integer n, 4 divides n^2 - n."},
+    "square-plus-one":{"a":[1,0,1],"m":3,"claim":"For every integer n, 3 divides n^2 + 1."},
 }
 
 def poly(a,n):
