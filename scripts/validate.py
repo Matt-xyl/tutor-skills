@@ -63,7 +63,7 @@ def main():
     required = [
         "README.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "LICENSE",
         "docs/examples.md", "docs/design-notes.md", "docs/behavioral-checks.md",
-        ".github/workflows/validate.yml", ".github/pull_request_template.md",
+        ".github/workflows/ci.yml", ".github/pull_request_template.md",
         ".github/ISSUE_TEMPLATE/behavior-report.md", ".github/ISSUE_TEMPLATE/improvement.md",
     ]
     for name in required:
