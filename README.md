@@ -2,7 +2,7 @@
 
 Six agent skills for learning with an AI tutor: general study, mathematics, research, programming, AI engineering, and INDENGPT for stricter independent practice.
 
-The tutors help you understand a topic, attempt the work, and repair the part that went wrong. They also answer direct questions directly. If you ask for an explanation or a complete solution, they provide it, while keeping that help separate from evidence of what you can do independently.
+Bring the tutor a question or an attempt. It can explain an unfamiliar idea or point to the first step of your work that needs another look. You can also ask for a complete solution. For a check of independent work, use a fresh problem afterward.
 
 ## Branches & Major Variants
 
@@ -11,9 +11,9 @@ The tutors help you understand a topic, attempt the work, and repair the part th
 | [Blinded transcript evaluation](https://github.com/Matt-xyl/tutor-skills/tree/variant/blinded-transcript-eval) | The 16 archived replies can be rated without displaying the previous judgments; with no rating pairs, agreement is undefined. |
 | [Proof repair](https://github.com/Matt-xyl/tutor-skills/tree/variant/proof-repair) | In the scripted example an incorrect residue proof is rejected and a later difference certificate is accepted **after a hint**, not as independent work. |
 
-## What feedback actually looked like
+## An archived math exchange
 
-In [archived case math-02](docs/results/2026-10-20.json), the fictional learner asked whether x² = 4 implies x = 2. The tutor gave x = −2 as a counterexample and stopped there, as requested. Run `python scripts/replay_case.py math-02` for the actual request, reply and review criterion. This is evidence that one response met a narrow instruction. The learner did not submit a fresh proof afterward, so this record does **not** show independent mastery. The original run did not record the exact model.
+In [archived case math-02](docs/results/2026-10-20.json), a fictional learner asked whether x² = 4 implies x = 2. The tutor gave x = −2 as a counterexample and stopped there, as requested. Run `python scripts/replay_case.py math-02` to read the request, reply and review criterion. The reply followed that instruction. The record contains no subsequent independent proof from the learner and does not identify the exact model.
 
 ## Choose a skill
 
@@ -26,15 +26,15 @@ In [archived case math-02](docs/results/2026-10-20.json), the fictional learner 
 | [AI engineering tutor](skills/ai-engineering-tutor/SKILL.md) | Moving from programming practice to reproducible ML experiments and AI applications | “Use ai-engineering-tutor. Help me choose a small project based on the Python I can currently write.” |
 | [INDENGPT](skills/indengpt/SKILL.md) | Keeping the reasoning yours during a problem or study block | “Use INDENGPT for this problem. Give no hints unless I ask.” |
 
-Start with the tutor closest to your goal. You do not need all six active at once. INDENGPT can work on its own or alongside a tutor; it changes how much help is given before an attempt.
+Pick the tutor that fits the work. You don’t need all six at once. Use INDENGPT alone or with a tutor when you want to set how much help you receive before an attempt.
 
 ## Get started
 
-These are instruction files in the [Agent Skills format](https://agentskills.io/specification). They need an assistant that can read skill files. They do not require an API key, a paid course, or a particular model to read and use the instructions. Your chosen assistant may have its own access requirements.
+The [Agent Skills format](https://agentskills.io/specification) defines the instruction files. Your assistant must be able to read them. The files themselves have no API-key, paid-course or model requirement; check your assistant’s own access rules.
 
 ### Install in Codex
 
-Ask the built-in installer to install one folder from this repository, for example:
+For example, ask the built-in installer for the math tutor:
 
 ```text
 Use $skill-installer to install skills/math-tutor from
@@ -52,31 +52,31 @@ You can also download or clone the repository and copy a complete skill folder i
 
 ### Use another assistant
 
-Use that assistant's documented Agent Skills installation method. If it cannot load skills, paste the selected `SKILL.md` into the conversation and ask it to follow the instructions for the current task. This is manual prompt use; it does not install a skill or guarantee that the assistant will follow every rule.
+Follow the assistant’s documented Agent Skills installation steps. If it cannot load skills, paste the selected `SKILL.md` into your conversation and ask it to follow those instructions for this task. Pasting a prompt neither installs a skill nor guarantees the assistant will follow each rule.
 
-Read a skill before installing it. These folders contain instructions and a license; the repository's validation script is for maintainers and is not needed during tutoring.
+Read the instructions and license before installing. Only maintainers need the validation script.
 
 ## What a session looks like
 
-In ordinary tutoring, you can bring your source, your attempt, or a question. The tutor uses what you already supplied and asks only for information that changes the next step. For new material, it teaches the missing idea. For familiar material, it can start with a problem and wait for your attempt.
+Give the tutor a source, a question or your own attempt. It uses what you have already supplied and asks for more only if the answer would change its next step. It can explain new material or, if the topic is familiar, give you a problem and wait for your attempt.
 
-Feedback usually identifies the first consequential gap and gives you a chance to repair it. A full critique, a worked solution, or a requested implementation can be useful too; the tutor should provide the help you asked for. Completing an assisted task and learning to do it independently are different outcomes, so a later fresh problem is needed when independence is what you want to check.
+When you submit work, the tutor usually identifies the first gap that affects the result and gives you a chance to fix it. Ask for a full critique, a worked solution or an implementation if that would help more. Try a fresh problem later if you want to know what you can do without help.
 
 Under INDENGPT, hints come only when requested. “Give me the full solution to this one” permits the solution for that item. “Turn off INDENGPT for this session” ends that restriction for the study block. [More example requests](docs/examples.md) show these boundaries.
 
 ## Bring your own context
 
-Tell the tutor your current goal and provide the relevant source or attempt. You can add a course rubric, preferred language, available time, or programming environment when it affects the work. There is no required learning-profile spreadsheet and no assumed curriculum.
+Include a course rubric, preferred language, time limit or programming environment if it affects the help you need. You can use your own curriculum without filling out a learning-profile spreadsheet.
 
-The public skills are adapted from a personal tutoring collection maintained by [Matt-xyl](https://github.com/Matt-xyl). Personal study records, private document links, and assumptions about one learner's background were removed. This repository is maintained separately; it does not read or synchronize anyone's private learning records.
+[Matt-xyl](https://github.com/Matt-xyl) adapted these skills from a personal tutoring collection and removed study records, private document links and assumptions about a particular learner. The public collection is maintained separately and does not read or synchronize anyone’s private records.
 
-## What has been checked
+## Checks and evidence
 
 The repository includes structural checks for the six skill folders, frontmatter, local links, bundled licenses, and accidental personal-context references. A set of [behavioral review cases](docs/behavioral-checks.md) describes what to check in an actual assistant session.
 
-The [October 20 behavioral pilot](docs/results/2026-10-20.md) records 16 actual responses to synthetic learner prompts. Each met its narrow reviewed condition in that run. The record includes the requests, replies, and limitations; the exact model identifier was not captured. It also includes a small [runnable parser example](examples/parse_integers.py) supplied by the programming tutor.
+The [October 20 behavioral pilot](docs/results/2026-10-20.md) preserves 16 actual replies to fictional learner prompts. Each reply met the specific condition its reviewer checked in that run. The requests, replies and limitations are available; the run did not record the exact model identifier. The programming tutor also supplied a [runnable parser example](examples/parse_integers.py).
 
-Structural validation does not show that a tutor improves learning. These prompts have not been established as an effective educational intervention, and different models may follow them differently. Claims about progress should come from the learner's actual work, including later independent performance when relevant. A source review and the limits of the design are recorded in [design notes](docs/design-notes.md).
+The structural checks and pilot do not establish that the skills improve learning. Models can respond differently to the same instructions. To assess progress, look at the learner’s work, including later independent attempts when relevant. The [design notes](docs/design-notes.md) cover sources and limitations.
 
 ## Contribute or report a problem
 
