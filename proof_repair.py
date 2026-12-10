@@ -49,12 +49,12 @@ def check(c,attempt):
 def replay(case_id,events):
     if case_id not in CASES:raise ValueError("unknown case")
     if type(events) is not list or len(events)>40:raise ValueError("use a list of up to 40 events")
-    c=CASES[case_id];assist="none";out=[]
+    c=CASES[case_id];assist="none";out=[]; prior={"corrective":0,"confirming":0}
     for event in events:
         if type(event) is not dict:raise ValueError("event must be an object")
         kind=event.get("kind")
         if kind=="hint":
-            if assist=="none":assist="hint"
+            if assist in ("none","feedback"):assist="hint"
             out.append({"event":"hint","text":"Test the statement on complete congruence classes, not an arbitrary handful of examples."})
         elif kind=="solution":
             assist="solution"
@@ -66,7 +66,10 @@ def replay(case_id,events):
             out.append({"event":"requested solution","text":msg})
         elif kind=="attempt":
             ok,msg=check(c,event)
-            out.append({"event":"attempt","accepted":ok,"assistance_seen":assist,"text":msg})
+            out.append({"event":"attempt","accepted":ok,"assistance_seen":assist,
+                        "prior_attempt_feedback":prior.copy(),"text":msg})
+            prior["confirming" if ok else "corrective"]+=1
+            if assist=="none":assist="feedback"
         else:raise ValueError("unknown event")
     return {"case":case_id,"claim":c["claim"],"record":out}
 
