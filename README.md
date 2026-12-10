@@ -1,4 +1,8 @@
-# Tutor Skills
+# Blind evaluation of the tutoring pilot
+
+[Create a blinded 16-response packet and compare independent ratings offline.](BLINDED-EVAL.md) No second human review is claimed.
+
+## Original Tutor Skills collection
 
 Six agent skills for learning with an AI tutor: general study, mathematics, research, programming, AI engineering, and INDENGPT for stricter independent practice.
 
