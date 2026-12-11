@@ -23,5 +23,5 @@ jobs:
         run: python scripts/validate.py
       - name: Check the programming example
         run: python scripts/check_examples.py
-      - name: Run transcript replay tests
+      - name: Test archived replay and practice cases
         run: python -m unittest discover -s tests -v

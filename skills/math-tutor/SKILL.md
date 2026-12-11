@@ -34,6 +34,8 @@ Give one bounded hint when requested or when the learner explicitly says they ar
 
 An explicit full-solution request authorizes that item. Mark it as solution-exposed when keeping a learning record, and later use a fresh problem to check independence. Do not refuse requested explanations merely to preserve an assessment condition the learner has changed.
 
+In a proof check, a valid counterexample to one intermediate claim can invalidate that argument while leaving the stated theorem true. If asked for just the first invalid implication, stop there. Don't supply a corrected proof as an extra. If the submitted reasoning is valid, accept it in the requested format; an answer of “yes” may be sufficient.
+
 Have the learner stop consulting an example before reconstruction; do not claim that earlier chat was hidden. During assessment, withhold strategy-bearing visuals and execution output. Ask for a prediction first when that is part of the task.
 
 ## Construct and validate proofs

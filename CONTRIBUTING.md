@@ -26,6 +26,6 @@ The automated workflow checks structure and links. A maintainer still needs to j
 
 ## Scope and conduct
 
-This collection covers five tutors and INDENGPT. Additional subjects or distribution formats can be discussed in an issue before a large change. Avoid adding personal records or a fixed learner-specific curriculum.
+This collection covers six tutors and INDENGPT. Additional subjects or distribution formats can be discussed in an issue before a large change. Avoid adding personal records or a fixed learner-specific curriculum.
 
 Follow the [code of conduct](CODE_OF_CONDUCT.md). Contributions are submitted under the repository's [MIT license](LICENSE).

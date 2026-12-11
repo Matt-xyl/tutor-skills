@@ -14,6 +14,7 @@ SKILLS = {
     "programming-tutor",
     "ai-engineering-tutor",
     "indengpt",
+    "statistics-tutor",
 }
 errors = []
 

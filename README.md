@@ -1,6 +1,6 @@
 # Tutor Skills
 
-Six agent skills for learning with an AI tutor: general study, mathematics, research, programming, AI engineering, and INDENGPT for stricter independent practice.
+Seven agent skills for learning with an AI tutor: general study, mathematics, statistics, research, programming, AI engineering, and INDENGPT for stricter independent practice.
 
 Bring the tutor a question or an attempt. It can explain an unfamiliar idea or point to the first step of your work that needs another look. You can also ask for a complete solution. For a check of independent work, use a fresh problem afterward.
 
@@ -10,6 +10,10 @@ Bring the tutor a question or an attempt. It can explain an unfamiliar idea or p
 |---|---|
 | [Blinded transcript evaluation](https://github.com/Matt-xyl/tutor-skills/tree/variant/blinded-transcript-eval) | The 16 archived replies can be rated without displaying the previous judgments; with no rating pairs, agreement is undefined. |
 | [Proof repair](https://github.com/Matt-xyl/tutor-skills/tree/variant/proof-repair) | In the scripted example an incorrect residue proof is rejected and a later difference certificate is accepted **after a hint**, not as independent work. |
+
+## Try a problem before seeing the answer
+
+Run `python scripts/practice_case.py st-02` for a parcel-sorting problem. Decide which parcels go in the denominator. Add `--hint` for one cue or `--solution` for the worked answer. `python scripts/practice_case.py` lists eight invented problems in statistics, programming and proof review. The command works offline, never grades the learner and does not record an answer. [Practice guide](docs/practice/README.md).
 
 ## An archived math exchange
 
@@ -21,12 +25,13 @@ In [archived case math-02](docs/results/2026-10-20.json), a fictional learner as
 | --- | --- | --- |
 | [General learning tutor](skills/general-learning-tutor/SKILL.md) | Studying a source, recall, comparing similar concepts, and later review | “Use general-learning-tutor to help me study these notes. Start with the distinction between the two concepts.” |
 | [Math tutor](skills/math-tutor/SKILL.md) | Mathematical definitions, method selection, calculus, and proofs | “Use math-tutor. Check my proof and identify the first step that needs justification.” |
+| [Statistics tutor](skills/statistics-tutor/SKILL.md) | Comparing groups, finding probabilities, and deciding what a study can claim | “Nine of 12 passed in one group and six of 12 in the other. Can I say the change caused it?” |
 | [Research coach](skills/research-coach/SKILL.md) | Mathematical research, study design, computation, sources, and manuscript feedback | “Use research-coach. Does this conclusion follow from the experiment I described?” |
 | [Programming tutor](skills/programming-tutor/SKILL.md) | Learning to write, explain, debug, test, and modify code | “Use programming-tutor. Here is my code and the output I expected. Help me locate the first mismatch.” |
 | [AI engineering tutor](skills/ai-engineering-tutor/SKILL.md) | Moving from programming practice to reproducible ML experiments and AI applications | “Use ai-engineering-tutor. Help me choose a small project based on the Python I can currently write.” |
 | [INDENGPT](skills/indengpt/SKILL.md) | Keeping the reasoning yours during a problem or study block | “Use INDENGPT for this problem. Give no hints unless I ask.” |
 
-Pick the tutor that fits the work. You don’t need all six at once. Use INDENGPT alone or with a tutor when you want to set how much help you receive before an attempt.
+Pick the tutor that fits the work. You don’t need all seven at once. Use INDENGPT alone or with a tutor when you want to set how much help you receive before an attempt.
 
 ## Get started
 
@@ -72,7 +77,7 @@ Include a course rubric, preferred language, time limit or programming environme
 
 ## Checks and evidence
 
-The repository includes structural checks for the six skill folders, frontmatter, local links, bundled licenses, and accidental personal-context references. A set of [behavioral review cases](docs/behavioral-checks.md) describes what to check in an actual assistant session.
+The repository includes structural checks for the seven skill folders, frontmatter, local links, bundled licenses, and accidental personal-context references. A set of [behavioral review cases](docs/behavioral-checks.md) describes what to check in an actual assistant session.
 
 The [October 20 behavioral pilot](docs/results/2026-10-20.md) preserves 16 actual replies to fictional learner prompts. Each reply met the specific condition its reviewer checked in that run. The requests, replies and limitations are available; the run did not record the exact model identifier. The programming tutor also supplied a [runnable parser example](examples/parse_integers.py).
 
@@ -87,6 +92,7 @@ For changes, read [CONTRIBUTING.md](CONTRIBUTING.md). To run the local checks wi
 ```sh
 python scripts/validate.py
 python scripts/check_examples.py
+python -m unittest discover -s tests -v
 ```
 
 See the [changelog](CHANGELOG.md) for versioned changes. Maintained by Matt-xyl. Released under the [MIT license](LICENSE).

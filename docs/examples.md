@@ -84,3 +84,15 @@ The solution is now permitted for that item. Future items in the block retain th
 ```text
 Turn off INDENGPT for this session and explain the topic directly.
 ```
+
+## Interpret a comparison
+
+> Use statistics-tutor. Calculate the difference between my two pass rates, then say what you'd need to know before calling it a treatment effect.
+
+If the underlying counts are known, the calculation does not have to wait for a study-design discussion. The design matters when interpreting it.
+
+## Trace the first mismatching iteration
+
+> Use programming-tutor. Here is my loop and what I thought it printed. Give one hint about my first incorrect prediction. Don't show the output yet.
+
+If the learner requests a complete trace instead, the tutor can show the state at each line.

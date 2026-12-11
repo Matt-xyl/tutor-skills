@@ -1,0 +1,66 @@
+[
+  {
+    "id": "st-01",
+    "subject": "statistics",
+    "prompt": "Twenty-four available devices are randomly assigned to two settings. Nine of 12 in A pass; six of 12 in B pass. How much higher is A's pass rate in percentage points? What does the way the devices were selected and assigned let you say?",
+    "hint": "Count passes within each setting. Selection of devices and assignment of settings answer different questions.",
+    "solution": "A is 75% versus 50% for B, a difference of 25 percentage points (a 50% relative increase). Random assignment supports a causal comparison for these devices under the stated design. These available devices were not a random sample of all devices. The observed gap alone does not prove the true effect is positive.",
+    "follow_up": "Which claim would change if the devices were randomly sampled from a register but already used different settings?"
+  },
+  {
+    "id": "st-02",
+    "subject": "statistics",
+    "prompt": "A sorting station flagged 18 of 30 fragile parcels and 9 of 90 ordinary parcels. Choose a parcel at random from those flagged. What is the chance it is fragile? Is that the same question as choosing from the fragile parcels and asking whether one was flagged?",
+    "hint": "Which pile is the draw actually from?",
+    "solution": "Among the 27 flagged parcels, 18 are fragile, so the answer is 18/27 = 2/3. Among the 30 fragile parcels, 18 are flagged, so the reversed conditional is 18/30 = 3/5.",
+    "follow_up": "What if the station flagged no parcels at all?"
+  },
+  {
+    "id": "st-03",
+    "subject": "statistics",
+    "prompt": "Two sensors had before readings 0 and 10. Later readings, with the sensor IDs lost, are 2 and 12. Can you recover the mean change? Can you recover the spread of the changes? Explain.",
+    "hint": "Write down the two possible ways to match the before and after readings.",
+    "solution": "The mean change is 2 for either pairing: the after mean is 7 and the before mean is 5. Pairing in order gives differences 2 and 2; reversing the pairing gives 12 and −8. The spread, and hence the paired standard error, cannot be recovered from these unpaired lists.",
+    "follow_up": "If both before readings were identical, would a swap change the spread?"
+  },
+  {
+    "id": "st-04",
+    "subject": "statistics",
+    "prompt": "A report says, “Our test returned p = .03, so there is a 3% chance the null hypothesis is true.” Which part needs correcting?",
+    "hint": "Ask what the calculation takes as its starting assumption.",
+    "solution": "The .03 is calculated under the null and the test assumptions; it is not the probability the null is true after observing the data. For a prespecified upper-tail test, .03 is the null probability of a statistic at least as high as the observed one. Other tests can define their tails differently.",
+    "follow_up": "Does p = .25 by itself show that two effects are equivalent?"
+  },
+  {
+    "id": "py-01",
+    "subject": "programming",
+    "prompt": "Python 3. Predict each printed value and the final value of n.\n\nn = 3\nfor step in [2, -1, 0]:\n    print(n)\n    n += step",
+    "hint": "On the first pass, which line reads n before either line changes it?",
+    "solution": "The three lines print 3, 5, and 4. The updates are 3→5, 5→4, 4→4. The final n is 4.",
+    "follow_up": "Move print(n) below the update. What changes, and what stays the same?"
+  },
+  {
+    "id": "py-02",
+    "subject": "programming",
+    "prompt": "Python 3. What do the two calls to print display?\n\noriginal = [[1], [2]]\nbackup = original.copy()\nbackup[0].append(9)\nbackup[1] = [8]\nprint(original)\nprint(backup)",
+    "hint": "After copy(), is the first inner list the same object in both outer lists?",
+    "solution": "The first call prints [[1, 9], [2]] and the second [[1, 9], [8]]. The first inner list is shared. Replacing slot 1 changes only the outer list named backup.",
+    "follow_up": "What would change if the original had contained only integers?"
+  },
+  {
+    "id": "ma-01",
+    "subject": "mathematics",
+    "prompt": "A learner claims: If an integer n is divisible by 4, then n is even. Their reason is “n² is divisible by 16, so n is divisible by 16, hence n is even.” Is the theorem false, or is a step in the proof false?",
+    "hint": "Try the intermediate implication with a small multiple of 4.",
+    "solution": "The theorem is true, but the implication from 16 dividing n² to 16 dividing n is false: n = 4 is a counterexample. A direct proof writes n = 4k = 2(2k). The counterexample refutes a step, not the theorem.",
+    "follow_up": "If only the first invalid step was requested, how much of this answer should a tutor give?"
+  },
+  {
+    "id": "ma-02",
+    "subject": "mathematics",
+    "prompt": "A learner writes: “If n is divisible by 6, then n = 6k for some integer k. Since n = 3(2k) and 2k is an integer, n is divisible by 3.” Is the proof valid? Answer only yes or no.",
+    "hint": "Find the definition that the last equality satisfies.",
+    "solution": "Yes.",
+    "follow_up": "Replace 6 and 3 by 12 and 4. Can you write a proof without looking back?"
+  }
+]

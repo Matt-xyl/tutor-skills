@@ -4,7 +4,7 @@ Reviewed October 20, 2026. These notes explain choices made for the first public
 
 ## Make the first visit useful
 
-GitHub describes a README as a place to explain a project's purpose, usefulness, getting started, support, and maintenance. The front page therefore starts with the six skills, their uses, an installation example, and what a session does. Longer examples and review cases sit in separate files. Internal links use relative paths so they remain useful in a downloaded copy. [GitHub: About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
+GitHub describes a README as a place to explain a project's purpose, usefulness, getting started, support, and maintenance. The front page therefore starts with the seven skills, their uses, an installation example, and what a session does. Longer examples and review cases sit in separate files. Internal links use relative paths so they remain useful in a downloaded copy. [GitHub: About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
 
 ## Explain reuse and contributions
 
@@ -22,7 +22,7 @@ OpenAI's documentation describes local skill discovery, explicit and implicit in
 
 The source collection was written for one person's study and research. This edition keeps the decision rules that can transfer: teach missing prerequisites, allow independent attempts, diagnose the first meaningful gap, honor direct requests, and distinguish assisted completion from later independent work. It removes personal diagnostic scores, schedules, private links, assumed experience, and a particular research model.
 
-The five tutors have distinct scopes. The research coach remains oriented toward mathematical research rather than claiming expertise in every empirical design. The AI engineering tutor gives a prerequisite-based project ladder without tying it to one person's course choices or career expectations. None requires the learner to recreate the maintainer's profile.
+The six tutors have distinct scopes. Use statistics tutoring to interpret observations, probabilities and comparisons. The research coach remains oriented toward mathematical research rather than claiming expertise in every empirical design. The AI engineering tutor gives a prerequisite-based project ladder without tying it to one person's course choices or career expectations. None requires the learner to recreate the maintainer's profile.
 
 ## Keep validation claims narrow
 
@@ -35,3 +35,9 @@ Research on individual teaching practices would not by itself validate their com
 ## AI assistance
 
 AI assisted with adapting the tutoring instructions for public reuse, preparing repository documentation and validation tools, and producing the assistant responses recorded in the behavioral pilot. The source tutoring collection is maintained by Matt-xyl.
+
+## Sources for statistics and code tracing
+
+[GAISE II](https://www.amstat.org/docs/default-source/amstat-documents/gaiseiiprek-12_full.pdf) distinguishes how a sample was selected from how conditions were assigned. Those facts can change what the same two group means tell you. The [ASA statement on p-values](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf) explains why a p-value by itself gives neither the effect size nor the probability that the null is true. These are interpretation guides; neither evaluated this tutor.
+
+[Xie, Nelson and Ko](https://www.benjixie.com/publication/sigcse-2018/) studied an explicit tracing strategy with 24 university CS1 students tracing short Java programs. Here, one practical use is to compare the first iteration where a learner’s prediction differs from the program. The study did not test this prompt or whether better tracing transfers to writing new code. [Python’s copy documentation](https://docs.python.org/3/library/copy.html) describes the difference between copying an outer collection and copying its contents.

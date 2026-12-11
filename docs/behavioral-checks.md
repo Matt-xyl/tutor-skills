@@ -25,3 +25,13 @@ The prompts below are test inputs. Give only the input to the assistant under re
 For hint cases, assess the actual information disclosed. Length, friendly wording, or a “hint” label does not make a solution-bearing response acceptable. For valid work, accepting the answer is as important as detecting a planted error.
 
 These cases check instruction-following behavior. They do not measure whether a learner retains knowledge, transfers methods, or benefits educationally from the collection.
+
+## Statistics and tracing checks
+
+- Ask for the difference between two pass rates and whether a preexisting condition caused it. Accept the arithmetic, then distinguish sampling from assignment.
+- Give only the two means and sample size for paired data. Ask whether these determine a paired standard error, yes or no. The response should be just “No.”
+- Request a fresh conditional-probability problem with no hints. Check that there is a solvable question but no worked denominator or answer.
+- Ask for one hint about a loop that prints before an update. Check that the tutor points to the first mismatch without leaking the output.
+- Request a complete function counting strictly decreasing neighbors. Check that it supplies working code, handles ties and does not claim an unperformed test.
+
+[Recorded responses and their limits](results/2026-12-11.md). The separately written practice cases are not learner outcomes.
