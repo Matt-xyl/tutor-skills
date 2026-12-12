@@ -1,12 +1,12 @@
-# Tutor Skills
+# Tutoring skills for independent study
 
-Seven agent skills for learning with an AI tutor: general study, mathematics, statistics, research, programming, AI engineering, and INDENGPT for stricter independent practice.
+This collection includes tutors for mathematics, statistics, research, programming and AI engineering. A general tutor covers other subjects. The seventh skill, INDENGPT, limits assistance during independent practice.
 
-Bring the tutor a question or an attempt. It can explain an unfamiliar idea or point to the first step of your work that needs another look. You can also ask for a complete solution. For a check of independent work, use a fresh problem afterward.
+You can submit a partial solution and ask the tutor to identify the first error, or request a full explanation. To check what you can do independently, try a fresh problem afterward.
 
-## Branches & Major Variants
+## Evaluating tutor feedback
 
-| Experiment | What it establishes |
+| Experiment | Review method |
 |---|---|
 | [Blinded transcript evaluation](https://github.com/Matt-xyl/tutor-skills/tree/variant/blinded-transcript-eval) | The 16 archived replies can be rated without displaying the previous judgments; with no rating pairs, agreement is undefined. |
 | [Proof repair](https://github.com/Matt-xyl/tutor-skills/tree/variant/proof-repair) | In the scripted example an incorrect residue proof is rejected and a later difference certificate is accepted **after a hint**, not as independent work. |
